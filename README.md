@@ -1,2 +1,0 @@
-# Adv_Artificial_Intelligence_FinalProject
-Final Project for Advanced Artificial Intelligence Class

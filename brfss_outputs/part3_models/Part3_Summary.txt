@@ -1,0 +1,107 @@
+PART 3 — COMPLETE MODEL DEVELOPMENT
+
+
+Split counts
+
+{
+  "development": 308022,
+  "fit": 246417,
+  "validation": 61605,
+  "test": 77006
+}
+
+
+Why these algorithms
+
+{
+  "Logistic regression": "Interpretable, additive binary-classification starting point for tabular survey data.",
+  "Random forest": "Captures nonlinear relationships and interactions among the five predictors.",
+  "Majority baseline": "Tests whether a useful model does more than select the larger class."
+}
+
+
+Preprocessing: per-variable response recoding; unknown categorical level; training median and missing indicator for strength; one-hot encoding; numeric scaling.
+
+Feature selection: domain-based five predictors, excluding BMI/height/weight and identifiers; training-only SelectPercentile at 75% vs 100%.
+
+
+Experiments (all scores are validation scores)
+
+                                      name  validation_accuracy  validation_precision  validation_recall  validation_f1
+                         Majority baseline               0.6697                0.0000             0.0000         0.0000
+               LR C=1, ordinary, keep=100%               0.6727                0.5188             0.1271         0.2041
+                LR C=1, ordinary, keep=75%               0.6727                0.5178             0.1339         0.2128
+               LR C=1, balanced, keep=100%               0.6043                0.4294             0.6011         0.5009
+                LR C=1, balanced, keep=75%               0.6051                0.4293             0.5934         0.4982
+             LR C=0.1, ordinary, keep=100%               0.6727                0.5185             0.1269         0.2039
+              LR C=0.1, ordinary, keep=75%               0.6726                0.5172             0.1355         0.2147
+             LR C=0.1, balanced, keep=100%               0.6045                0.4294             0.6005         0.5008
+              LR C=0.1, balanced, keep=75%               0.6050                0.4292             0.5932         0.4981
+              LR C=10, ordinary, keep=100%               0.6727                0.5188             0.1271         0.2041
+               LR C=10, ordinary, keep=75%               0.6727                0.5178             0.1339         0.2128
+              LR C=10, balanced, keep=100%               0.6043                0.4294             0.6011         0.5009
+               LR C=10, balanced, keep=75%               0.6051                0.4293             0.5934         0.4982
+RF depth=None, leaf=1, ordinary, keep=100%               0.6629                0.4751             0.1943         0.2757
+  RF depth=8, leaf=20, ordinary, keep=100%               0.6735                0.5666             0.0487         0.0897
+ RF depth=14, leaf=20, ordinary, keep=100%               0.6748                0.5458             0.0931         0.1591
+RF depth=14, leaf=100, ordinary, keep=100%               0.6746                0.5505             0.0814         0.1418
+ RF depth=14, leaf=20, balanced, keep=100%               0.5980                0.4263             0.6272         0.5076
+  RF depth=14, leaf=20, balanced, keep=75%               0.5912                0.4219             0.6414         0.5090
+
+
+Selected configuration
+
+{
+  "name": "RF depth=14, leaf=20, balanced, keep=75%",
+  "family": "Random forest",
+  "parameters": {
+    "n_estimators": 100,
+    "max_depth": 14,
+    "min_samples_leaf": 20,
+    "class_weight": "balanced"
+  },
+  "percentile": 75
+}
+
+
+Selected encoded feature names
+
+[
+  "categories__EXERANY2_1.0",
+  "categories__EXERANY2_2.0",
+  "categories___AGEG5YR_0.0",
+  "categories___AGEG5YR_1.0",
+  "categories___AGEG5YR_2.0",
+  "categories___AGEG5YR_5.0",
+  "categories___AGEG5YR_6.0",
+  "categories___AGEG5YR_7.0",
+  "categories___AGEG5YR_8.0",
+  "categories___AGEG5YR_9.0",
+  "categories___AGEG5YR_10.0",
+  "categories___AGEG5YR_12.0",
+  "categories___AGEG5YR_13.0",
+  "categories___EDUCAG_1.0",
+  "categories___EDUCAG_2.0",
+  "categories___EDUCAG_3.0",
+  "categories___EDUCAG_4.0",
+  "categories___INCOMG1_0.0",
+  "categories___INCOMG1_1.0",
+  "categories___INCOMG1_2.0",
+  "categories___INCOMG1_3.0",
+  "categories___INCOMG1_4.0",
+  "categories___INCOMG1_7.0",
+  "strength__STRFREQ_"
+]
+
+
+Saved model: final_obesity_model.joblib
+
+Refitted on the full development portion after validation selection. Reload predictions verified.
+
+The test set has not been scored and was not used to select parameters or features.
+
+Single stratified validation split, not cross-validation. Model performance on new data is not yet established.
+
+All candidate training and validation metrics are unweighted; EDA weighted rates are a separate analysis.
+
+Sample-based current-status classification, not diagnosis, causation, or future risk. Earlier EDA viewed the full sample; strict confirmatory evaluation requires new independent data.

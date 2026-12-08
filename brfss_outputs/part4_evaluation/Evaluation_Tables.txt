@@ -1,0 +1,187 @@
+PART 4 — MODEL EVALUATION
+
+All primary scores below use the same 77,006 held-out respondents.
+
+Frozen configurations; no test-based tuning, threshold changes, or winner replacement.
+
+
+UNWEIGHTED TEST RESULTS
+
+                        accuracy  precision   recall  specificity       f1  balanced_accuracy  roc_auc  average_precision
+Majority baseline        0.66966    0.00000  0.00000      1.00000  0.00000            0.50000  0.50000            0.33034
+Logistic regression      0.60607    0.43131  0.60441      0.60689  0.50340            0.60565  0.64088            0.44508
+Selected random forest   0.59436    0.42455  0.64140      0.57115  0.51092            0.60628  0.64464            0.44814
+
+
+UNWEIGHTED TRAINING RESULTS
+
+                        accuracy  precision   recall  specificity       f1  balanced_accuracy  roc_auc  average_precision
+Majority baseline        0.66967    0.00000  0.00000      1.00000  0.00000            0.50000  0.50000            0.33033
+Logistic regression      0.60641    0.43176  0.60581      0.60671  0.50419            0.60626  0.64272            0.44877
+Selected random forest   0.59870    0.42918  0.65100      0.57291  0.51732            0.61195  0.65360            0.46302
+
+
+CONFUSION COUNTS (tn, fp, fn, tp)
+
+{
+  "Majority baseline": {
+    "tn": 51568,
+    "fp": 0,
+    "fn": 25438,
+    "tp": 0
+  },
+  "Logistic regression": {
+    "tn": 31296,
+    "fp": 20272,
+    "fn": 10063,
+    "tp": 15375
+  },
+  "Selected random forest": {
+    "tn": 29453,
+    "fp": 22115,
+    "fn": 9122,
+    "tp": 16316
+  }
+}
+
+
+SURVEY-WEIGHTED TEST POINT METRICS (no survey-design-based confidence intervals)
+
+                        accuracy  precision   recall  specificity       f1  balanced_accuracy  roc_auc  average_precision
+Majority baseline        0.66869    0.00000  0.00000      1.00000  0.00000            0.50000  0.50000            0.33131
+Logistic regression      0.59459    0.42500  0.63366      0.57523  0.50876            0.60444  0.63712            0.43391
+Selected random forest   0.58648    0.42082  0.65933      0.55038  0.51374            0.60485  0.63972            0.43860
+
+
+SELECTED-FOREST SUBGROUPS (unweighted; rates are not adjusted for other factors)
+
+         dimension                      group     n  positive_n  accuracy  precision  recall  false_positive_rate     f1
+               Age                      18–24  4682         964    0.7920     0.3214  0.0093               0.0051 0.0181
+               Age                      25–29  3739        1098    0.6103     0.3781  0.5073               0.3468 0.4333
+               Age                      30–34  4430        1478    0.5587     0.4034  0.6739               0.4990 0.5047
+               Age                      35–39  4760        1647    0.5697     0.4231  0.6697               0.4831 0.5186
+               Age                      40–44  5034        1941    0.5594     0.4555  0.7300               0.5477 0.5610
+               Age                      45–49  4779        1880    0.5323     0.4444  0.7553               0.6123 0.5596
+               Age                      50–54  5571        2298    0.5301     0.4602  0.8046               0.6627 0.5855
+               Age                      55–59  6094        2361    0.5189     0.4370  0.8391               0.6836 0.5747
+               Age                      60–64  7462        2801    0.5347     0.4317  0.7572               0.5990 0.5499
+               Age                      65–69  8215        2853    0.5479     0.4126  0.7119               0.5394 0.5224
+               Age                      70–74  7865        2601    0.5331     0.3894  0.7247               0.5616 0.5066
+               Age                      75–79  6357        1865    0.6490     0.4091  0.4418               0.2649 0.4249
+               Age                        80+  7211        1445    0.7985     0.4535  0.0270               0.0082 0.0509
+               Age                    Unknown   807         206    0.6803     0.3818  0.4078               0.2263 0.3944
+            Income                   <$15,000  3334        1309    0.5165     0.4379  0.8167               0.6775 0.5701
+            Income             $15,000–24,999  5543        2139    0.5412     0.4449  0.7620               0.5975 0.5618
+            Income             $25,000–34,999  7054        2555    0.5454     0.4255  0.7284               0.5586 0.5372
+            Income             $35,000–49,999  8809        3149    0.5749     0.4389  0.6796               0.4834 0.5333
+            Income             $50,000–99,999 20105        6860    0.5820     0.4274  0.6622               0.4595 0.5195
+            Income           $100,000–199,999 14591        4669    0.5921     0.4132  0.6539               0.4370 0.5064
+            Income                  $200,000+  5063        1239    0.7081     0.3779  0.2986               0.1593 0.3336
+            Income                    Unknown 12507        3518    0.6564     0.4045  0.4690               0.2702 0.4344
+          Activity          Reported activity 58615       17368    0.6173     0.3917  0.5270               0.3447 0.4494
+          Activity       No reported activity 18194        8010    0.5211     0.4764  0.8878               0.7673 0.6201
+          Activity                    Unknown   197          60    0.5279     0.3796  0.8667               0.6204 0.5279
+         Education          Below high school  4147        1653    0.5052     0.4327  0.7762               0.6744 0.5557
+         Education                High school 18916        6974    0.5490     0.4331  0.7230               0.5526 0.5417
+         Education     Some college/technical 20462        7419    0.5487     0.4317  0.7726               0.5786 0.5539
+         Education College/technical graduate 33236        9340    0.6596     0.4054  0.4531               0.2597 0.4280
+         Education                    Unknown   245          52    0.5673     0.2500  0.5192               0.4197 0.3375
+ Strength activity                     0/week 34742       13428    0.5110     0.4312  0.8313               0.6909 0.5679
+ Strength activity              >0 to <2/week  9492        3077    0.6138     0.4265  0.5557               0.3584 0.4826
+ Strength activity                2 to 7/week 29793        7996    0.6836     0.4028  0.3707               0.2016 0.3861
+ Strength activity                    >7/week   616         179    0.6607     0.3958  0.3184               0.1991 0.3529
+ Strength activity                    Unknown  2363         758    0.5997     0.4089  0.5567               0.3801 0.4715
+Missing predictors               All observed 62190       21175    0.5826     0.4280  0.6713               0.4631 0.5227
+Missing predictors       At least one unknown 14816        4263    0.6435     0.4025  0.4931               0.2957 0.4432
+ True BMI category                Underweight  1254           0    0.5742     0.0000     NaN               0.4258    NaN
+ True BMI category             Healthy weight 22936           0    0.6287     0.0000     NaN               0.3713    NaN
+ True BMI category                 Overweight 27378           0    0.5228     0.0000     NaN               0.4772    NaN
+ True BMI category                    Obesity 25438       25438    0.6414     1.0000  0.6414                  NaN 0.7815
+
+
+DEVELOPMENT-ONLY OVERFITTING DIAGNOSTICS
+
+{
+  "Original unrestricted forest": {
+    "fitting": {
+      "n": 246417,
+      "positive_n": 81399,
+      "accuracy": 0.6984664207420754,
+      "precision": 0.6069834760583765,
+      "recall": 0.24730033538495558,
+      "specificity": 0.9210146771867311,
+      "false_positive_rate": 0.07898532281326885,
+      "false_negative_rate": 0.7526996646150445,
+      "f1": 0.3514223614954217,
+      "balanced_accuracy": 0.5841575062858434,
+      "roc_auc": 0.7074676415983032,
+      "average_precision": 0.5492611740925072,
+      "brier_score": 0.1935740342187367,
+      "tn": 151984.0,
+      "fp": 13034.0,
+      "fn": 61269.0,
+      "tp": 20130.0
+    },
+    "validation": {
+      "n": 61605,
+      "positive_n": 20350,
+      "accuracy": 0.6631604577550524,
+      "precision": 0.47584046270635016,
+      "recall": 0.19405405405405404,
+      "specificity": 0.8945582353654102,
+      "false_positive_rate": 0.10544176463458975,
+      "false_negative_rate": 0.8059459459459459,
+      "f1": 0.27568152466054663,
+      "balanced_accuracy": 0.5443061447097322,
+      "roc_auc": 0.6152034976327789,
+      "average_precision": 0.4185658066620085,
+      "brier_score": 0.22018894404580241,
+      "tn": 36905.0,
+      "fp": 4350.0,
+      "fn": 16401.0,
+      "tp": 3949.0
+    }
+  },
+  "Selected forest settings": {
+    "fitting": {
+      "n": 246417,
+      "positive_n": 81399,
+      "accuracy": 0.5993579988393658,
+      "precision": 0.4299121373440559,
+      "recall": 0.6528090025675991,
+      "specificity": 0.572992037232302,
+      "false_positive_rate": 0.4270079627676981,
+      "false_negative_rate": 0.3471909974324009,
+      "f1": 0.5184169833317886,
+      "balanced_accuracy": 0.6129005198999505,
+      "roc_auc": 0.6557609556182862,
+      "average_precision": 0.46498311713853957,
+      "brier_score": 0.2317388905649167,
+      "tn": 94554.0,
+      "fp": 70464.0,
+      "fn": 28261.0,
+      "tp": 53138.0
+    },
+    "validation": {
+      "n": 61605,
+      "positive_n": 20350,
+      "accuracy": 0.5932635338040744,
+      "precision": 0.42321119775522853,
+      "recall": 0.6373955773955774,
+      "specificity": 0.5714943643194764,
+      "false_positive_rate": 0.4285056356805236,
+      "false_negative_rate": 0.3626044226044226,
+      "f1": 0.5086766407184454,
+      "balanced_accuracy": 0.6044449708575269,
+      "roc_auc": 0.6406146031885942,
+      "average_precision": 0.4492969369968689,
+      "brier_score": 0.23440286279798003,
+      "tn": 23577.0,
+      "fp": 17678.0,
+      "fn": 7379.0,
+      "tp": 12971.0
+    }
+  }
+}
+
+Saved Part 3 artifact was not modified.

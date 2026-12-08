@@ -1,0 +1,63 @@
+{
+  "target": "Current BMI-defined obesity: category 4=1; categories 1-3=0",
+  "raw_predictor_fields": [
+    "EXERANY2",
+    "STRFREQ_",
+    "_AGEG5YR",
+    "_EDUCAG",
+    "_INCOMG1"
+  ],
+  "raw_input_contract": "CDC response codes; STRFREQ_=3000 means 3/week. Use predict_saved_model() to recode raw inputs.",
+  "pipeline_input_contract": "Five cleaned numeric columns; unknown codes are NaN and STRFREQ_ is times/week.",
+  "selected_configuration": {
+    "name": "RF depth=14, leaf=20, balanced, keep=75%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced"
+    },
+    "percentile": 75
+  },
+  "selection_metric": "Validation F1 for class 1 at the default 0.5 decision threshold",
+  "validation_score_before_refit": 0.5089682601575294,
+  "development_rows": 308022,
+  "fitting_rows": 246417,
+  "validation_rows": 61605,
+  "reserved_test_rows": 77006,
+  "selected_encoded_features": [
+    "categories__EXERANY2_1.0",
+    "categories__EXERANY2_2.0",
+    "categories___AGEG5YR_0.0",
+    "categories___AGEG5YR_1.0",
+    "categories___AGEG5YR_2.0",
+    "categories___AGEG5YR_5.0",
+    "categories___AGEG5YR_6.0",
+    "categories___AGEG5YR_7.0",
+    "categories___AGEG5YR_8.0",
+    "categories___AGEG5YR_9.0",
+    "categories___AGEG5YR_10.0",
+    "categories___AGEG5YR_12.0",
+    "categories___AGEG5YR_13.0",
+    "categories___EDUCAG_1.0",
+    "categories___EDUCAG_2.0",
+    "categories___EDUCAG_3.0",
+    "categories___EDUCAG_4.0",
+    "categories___INCOMG1_0.0",
+    "categories___INCOMG1_1.0",
+    "categories___INCOMG1_2.0",
+    "categories___INCOMG1_3.0",
+    "categories___INCOMG1_4.0",
+    "categories___INCOMG1_7.0",
+    "strength__STRFREQ_"
+  ],
+  "encoded_features_before_selection": 32,
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.1",
+  "python_version": "3.15.2",
+  "survey_weights_used_for_training": false,
+  "test_set_evaluated": false,
+  "limitations": "Sample-based current-status classification, not diagnosis, causation, or future risk. Earlier EDA viewed the full sample; strict confirmatory evaluation requires new independent data."
+}

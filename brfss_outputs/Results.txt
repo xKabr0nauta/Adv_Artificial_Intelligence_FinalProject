@@ -1,0 +1,200 @@
+BRFSS 2023 — STEP-BY-STEP RESULTS
+
+========================================
+
+Original respondents: 433,323
+
+States + D.C.: 425,106
+
+Territories excluded: 8,217
+
+48 participating states + D.C.; Kentucky and Pennsylvania are absent.
+
+QUALITY — states + D.C.
+
+          Blank n  Blank %  Special-code n  Total missing n  Missing %
+Variable                                                              
+EXERANY2        2   0.0005            1242             1244       0.29
+STRFREQ_    14083   3.3128             203            14286       3.36
+_AGEG5YR        0   0.0000            7658             7658       1.80
+_EDUCAG         0   0.0000            2278             2278       0.54
+_INCOMG1        0   0.0000           85072            85072      20.01
+_BMI5CAT    40078   9.4278               0            40078       9.43
+
+QUALITY — full release (for comparison with earlier audit)
+
+          Blank n  Blank %  Special-code n  Total missing n  Missing %
+Variable                                                              
+EXERANY2        2   0.0005            1249             1251       0.29
+STRFREQ_    14173   3.2708             203            14376       3.32
+_AGEG5YR        0   0.0000            7779             7779       1.80
+_EDUCAG         0   0.0000            2325             2325       0.54
+_INCOMG1        0   0.0000           86623            86623      19.99
+_BMI5CAT    40535   9.3545               0            40535       9.35
+
+DUPLICATES — full original release
+
+{
+  "Missing respondent keys": 0,
+  "Extra repeated respondent keys": 0,
+  "Extra exact full-row duplicates": 0,
+  "Extra rows matching selected answers only": 381623
+}
+
+UNEXPECTED CODES
+
+{
+  "EXERANY2": 0,
+  "_AGEG5YR": 0,
+  "_EDUCAG": 0,
+  "_INCOMG1": 0,
+  "_BMI5CAT": 0,
+  "STRFREQ_": 0
+}
+
+VALID STRENGTH FREQUENCY — times/week, unweighted
+
+count    410820.000000
+mean          1.878544
+std           2.854640
+min           0.000000
+25%           0.000000
+50%           0.700000
+75%           3.000000
+95%           7.000000
+99%           7.000000
+max          97.000000
+
+Above 14/week (review flag only): 1,594
+
+Observed zero strength activity: 193,262
+
+TARGET CLASSES — unweighted labeled sample
+
+_BMI5CAT
+0    257841
+1    127187
+
+Percent class 1: 33.03%
+
+Unknown target: 40,078
+
+Complete on all six selected variables: 311,399
+
+Labeled rows with missing predictor(s): 73,629
+
+CATEGORICAL FREQUENCIES (NaN = missing)
+
+EXERANY2
+
+EXERANY2
+1.0    320455
+2.0    103407
+NaN      1244
+
+_AGEG5YR
+
+_AGEG5YR
+1.0     25786
+2.0     20770
+3.0     24278
+4.0     26649
+5.0     27873
+6.0     26457
+7.0     30530
+8.0     33424
+9.0     41108
+10.0    45306
+11.0    42825
+12.0    34036
+13.0    38406
+NaN      7658
+
+_EDUCAG
+
+_EDUCAG
+1.0     24309
+2.0    104253
+3.0    112319
+4.0    181947
+NaN      2278
+
+_INCOMG1
+
+_INCOMG1
+1.0     17931
+2.0     29874
+3.0     37512
+4.0     46424
+5.0    105627
+6.0     76042
+7.0     26624
+NaN     85072
+
+Physical activity — known group/BMI only
+
+                      Labeled sample n  Sample obesity %  Weighted obesity %  Weighted analysis sample n
+Group                                                                                                   
+Reported activity               293007            29.595              29.882                      293007
+No reported activity             91041            44.081              42.158                       91041
+
+Age group — known group/BMI only
+
+       Labeled sample n  Sample obesity %  Weighted obesity %  Weighted analysis sample n
+Group                                                                                    
+18–24             23316            20.561              19.485                       23316
+25–29             18479            29.525              30.347                       18479
+30–34             21573            33.060              33.407                       21573
+35–39             23933            35.173              35.215                       23933
+40–44             25187            37.551              36.883                       25187
+45–49             24054            39.686              39.259                       24054
+50–54             27872            40.765              40.033                       27872
+55–59             30690            39.749              39.182                       30690
+60–64             37672            37.335              37.746                       37672
+65–69             41652            35.062              35.284                       41652
+70–74             39416            32.636              33.253                       39416
+75–79             31573            29.145              29.990                       31573
+80+               35593            19.863              20.175                       35593
+
+Income — known group/BMI only
+
+                  Labeled sample n  Sample obesity %  Weighted obesity %  Weighted analysis sample n
+Group                                                                                               
+<$15,000                     16493            38.932              37.409                       16493
+$15,000–24,999               27750            37.950              36.155                       27750
+$25,000–34,999               35130            36.641              36.089                       35130
+$35,000–49,999               43927            35.716              35.483                       43927
+$50,000–99,999              100693            34.231              34.519                      100693
+$100,000–199,999             72946            32.265              32.805                       72946
+$200,000+                    25606            24.248              23.633                       25606
+
+PREPARATION
+
+{
+  "train_rows": 308022,
+  "test_rows": 77006,
+  "fit_rows": 246417,
+  "validation_rows": 61605,
+  "encoded_features": 32,
+  "selected_features": 24
+}
+
+PART 3 — validation-selected model refitted on the full development portion
+
+{
+  "Logistic regression": "Interpretable, additive binary-classification starting point for tabular survey data.",
+  "Random forest": "Captures nonlinear relationships and interactions among the five predictors.",
+  "Majority baseline": "Tests whether a useful model does more than select the larger class."
+}
+
+Test-set performance has not been measured. Parameter experiments and model saving are complete; see part3_models/.
+
+Weights were used only for descriptive rates, not for preprocessing or fitting the initial classifiers.
+
+Keep design variables and weights separately for later population-weighted evaluation.
+
+Weighted rates are crude, not age-adjusted; no confidence intervals are calculated.
+
+Associations are not causal effects and do not predict future obesity.
+
+Source: https://www.cdc.gov/brfss/annual_data/2023/files/LLCP2023XPT.zip

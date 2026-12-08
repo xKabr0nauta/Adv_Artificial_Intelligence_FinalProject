@@ -1,0 +1,297 @@
+{
+  "original_n": 433323,
+  "states_dc_n": 425106,
+  "target_counts": {
+    "0": 257841,
+    "1": 127187
+  },
+  "target_missing_n": 40078,
+  "quality": [
+    {
+      "Variable": "EXERANY2",
+      "Blank n": 2,
+      "Blank %": 0.0005,
+      "Special-code n": 1242,
+      "Total missing n": 1244,
+      "Missing %": 0.29
+    },
+    {
+      "Variable": "STRFREQ_",
+      "Blank n": 14083,
+      "Blank %": 3.3128,
+      "Special-code n": 203,
+      "Total missing n": 14286,
+      "Missing %": 3.36
+    },
+    {
+      "Variable": "_AGEG5YR",
+      "Blank n": 0,
+      "Blank %": 0.0,
+      "Special-code n": 7658,
+      "Total missing n": 7658,
+      "Missing %": 1.8
+    },
+    {
+      "Variable": "_EDUCAG",
+      "Blank n": 0,
+      "Blank %": 0.0,
+      "Special-code n": 2278,
+      "Total missing n": 2278,
+      "Missing %": 0.54
+    },
+    {
+      "Variable": "_INCOMG1",
+      "Blank n": 0,
+      "Blank %": 0.0,
+      "Special-code n": 85072,
+      "Total missing n": 85072,
+      "Missing %": 20.01
+    },
+    {
+      "Variable": "_BMI5CAT",
+      "Blank n": 40078,
+      "Blank %": 9.4278,
+      "Special-code n": 0,
+      "Total missing n": 40078,
+      "Missing %": 9.43
+    }
+  ],
+  "strength_stats": {
+    "count": 410820.0,
+    "mean": 1.878543951122146,
+    "std": 2.8546396190693946,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.7,
+    "75%": 3.0,
+    "95%": 7.0,
+    "99%": 7.0,
+    "max": 97.0
+  },
+  "strength_high_n": 1594,
+  "duplicates_full_release": {
+    "Missing respondent keys": 0,
+    "Extra repeated respondent keys": 0,
+    "Extra exact full-row duplicates": 0,
+    "Extra rows matching selected answers only": 381623
+  },
+  "rates": {
+    "EXERANY2": [
+      {
+        "Group": "Reported activity",
+        "Labeled sample n": 293007,
+        "Sample obesity %": 29.59451480681349,
+        "Weighted obesity %": 29.881938565576817,
+        "Weighted analysis sample n": 293007
+      },
+      {
+        "Group": "No reported activity",
+        "Labeled sample n": 91041,
+        "Sample obesity %": 44.08123812348283,
+        "Weighted obesity %": 42.1575145649158,
+        "Weighted analysis sample n": 91041
+      }
+    ],
+    "_AGEG5YR": [
+      {
+        "Group": "18\u201324",
+        "Labeled sample n": 23316,
+        "Sample obesity %": 20.5609881626351,
+        "Weighted obesity %": 19.484913492678942,
+        "Weighted analysis sample n": 23316
+      },
+      {
+        "Group": "25\u201329",
+        "Labeled sample n": 18479,
+        "Sample obesity %": 29.525407219005356,
+        "Weighted obesity %": 30.347293256351637,
+        "Weighted analysis sample n": 18479
+      },
+      {
+        "Group": "30\u201334",
+        "Labeled sample n": 21573,
+        "Sample obesity %": 33.05984332267185,
+        "Weighted obesity %": 33.40741583422789,
+        "Weighted analysis sample n": 21573
+      },
+      {
+        "Group": "35\u201339",
+        "Labeled sample n": 23933,
+        "Sample obesity %": 35.173191827184226,
+        "Weighted obesity %": 35.21453866108058,
+        "Weighted analysis sample n": 23933
+      },
+      {
+        "Group": "40\u201344",
+        "Labeled sample n": 25187,
+        "Sample obesity %": 37.551117640052404,
+        "Weighted obesity %": 36.8834344612206,
+        "Weighted analysis sample n": 25187
+      },
+      {
+        "Group": "45\u201349",
+        "Labeled sample n": 24054,
+        "Sample obesity %": 39.68570715889249,
+        "Weighted obesity %": 39.258728513666604,
+        "Weighted analysis sample n": 24054
+      },
+      {
+        "Group": "50\u201354",
+        "Labeled sample n": 27872,
+        "Sample obesity %": 40.76492537313433,
+        "Weighted obesity %": 40.032537010655794,
+        "Weighted analysis sample n": 27872
+      },
+      {
+        "Group": "55\u201359",
+        "Labeled sample n": 30690,
+        "Sample obesity %": 39.74910394265233,
+        "Weighted obesity %": 39.181986965435414,
+        "Weighted analysis sample n": 30690
+      },
+      {
+        "Group": "60\u201364",
+        "Labeled sample n": 37672,
+        "Sample obesity %": 37.33542153323423,
+        "Weighted obesity %": 37.74551892946018,
+        "Weighted analysis sample n": 37672
+      },
+      {
+        "Group": "65\u201369",
+        "Labeled sample n": 41652,
+        "Sample obesity %": 35.061941803514834,
+        "Weighted obesity %": 35.284302054480364,
+        "Weighted analysis sample n": 41652
+      },
+      {
+        "Group": "70\u201374",
+        "Labeled sample n": 39416,
+        "Sample obesity %": 32.63649279480414,
+        "Weighted obesity %": 33.252776503113665,
+        "Weighted analysis sample n": 39416
+      },
+      {
+        "Group": "75\u201379",
+        "Labeled sample n": 31573,
+        "Sample obesity %": 29.1451556709847,
+        "Weighted obesity %": 29.98986385985674,
+        "Weighted analysis sample n": 31573
+      },
+      {
+        "Group": "80+",
+        "Labeled sample n": 35593,
+        "Sample obesity %": 19.863456297586605,
+        "Weighted obesity %": 20.17457697150686,
+        "Weighted analysis sample n": 35593
+      }
+    ],
+    "_INCOMG1": [
+      {
+        "Group": "<$15,000",
+        "Labeled sample n": 16493,
+        "Sample obesity %": 38.9316679803553,
+        "Weighted obesity %": 37.40940099326404,
+        "Weighted analysis sample n": 16493
+      },
+      {
+        "Group": "$15,000\u201324,999",
+        "Labeled sample n": 27750,
+        "Sample obesity %": 37.94954954954955,
+        "Weighted obesity %": 36.15483286956544,
+        "Weighted analysis sample n": 27750
+      },
+      {
+        "Group": "$25,000\u201334,999",
+        "Labeled sample n": 35130,
+        "Sample obesity %": 36.64104753771705,
+        "Weighted obesity %": 36.08932956658986,
+        "Weighted analysis sample n": 35130
+      },
+      {
+        "Group": "$35,000\u201349,999",
+        "Labeled sample n": 43927,
+        "Sample obesity %": 35.71607439615726,
+        "Weighted obesity %": 35.48323408191276,
+        "Weighted analysis sample n": 43927
+      },
+      {
+        "Group": "$50,000\u201399,999",
+        "Labeled sample n": 100693,
+        "Sample obesity %": 34.230780689819554,
+        "Weighted obesity %": 34.51877724408731,
+        "Weighted analysis sample n": 100693
+      },
+      {
+        "Group": "$100,000\u2013199,999",
+        "Labeled sample n": 72946,
+        "Sample obesity %": 32.26496312340635,
+        "Weighted obesity %": 32.80547882290855,
+        "Weighted analysis sample n": 72946
+      },
+      {
+        "Group": "$200,000+",
+        "Labeled sample n": 25606,
+        "Sample obesity %": 24.24822307271733,
+        "Weighted obesity %": 23.633357505278692,
+        "Weighted analysis sample n": 25606
+      }
+    ]
+  },
+  "preparation": {
+    "train_rows": 308022,
+    "test_rows": 77006,
+    "fit_rows": 246417,
+    "validation_rows": 61605,
+    "encoded_features": 32,
+    "selected_features": 24
+  },
+  "trained_models": [
+    "Majority baseline",
+    "Logistic regression",
+    "Random forest"
+  ],
+  "part3": {
+    "split": {
+      "train_rows": 308022,
+      "test_rows": 77006,
+      "fit_rows": 246417,
+      "validation_rows": 61605
+    },
+    "encoded_features": 32,
+    "selected_features": 24,
+    "selected_configuration": {
+      "name": "RF depth=14, leaf=20, balanced, keep=75%",
+      "family": "Random forest",
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": 14,
+        "min_samples_leaf": 20,
+        "class_weight": "balanced"
+      },
+      "percentile": 75
+    },
+    "validation_f1": 0.5089682601575294,
+    "trained_models": [
+      "Majority baseline",
+      "Logistic regression",
+      "Random forest"
+    ],
+    "algorithm_reasons": {
+      "Logistic regression": "Interpretable, additive binary-classification starting point for tabular survey data.",
+      "Random forest": "Captures nonlinear relationships and interactions among the five predictors.",
+      "Majority baseline": "Tests whether a useful model does more than select the larger class."
+    },
+    "test_set_evaluated": false,
+    "parameter_search_performed": true,
+    "trained_models_saved": true,
+    "saved_model": "part3_models/final_obesity_model.joblib"
+  },
+  "algorithm_reasons": {
+    "Logistic regression": "Interpretable, additive binary-classification starting point for tabular survey data.",
+    "Random forest": "Captures nonlinear relationships and interactions among the five predictors.",
+    "Majority baseline": "Tests whether a useful model does more than select the larger class."
+  },
+  "test_set_evaluated": false,
+  "parameter_search_performed": true,
+  "trained_models_saved": true
+}

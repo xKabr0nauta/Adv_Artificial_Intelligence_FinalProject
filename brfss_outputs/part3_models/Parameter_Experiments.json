@@ -1,0 +1,334 @@
+[
+  {
+    "name": "Majority baseline",
+    "family": "Baseline",
+    "parameters": {},
+    "percentile": 100,
+    "validation_accuracy": 0.6696696696696697,
+    "validation_precision": 0.0,
+    "validation_recall": 0.0,
+    "validation_f1": 0.0,
+    "validation_average_precision": 0.3303303303303303,
+    "validation_roc_auc": 0.5,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.20836954200058244
+  },
+  {
+    "name": "LR C=1, ordinary, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6727051375700024,
+    "validation_precision": 0.5187562688064192,
+    "validation_recall": 0.12707616707616706,
+    "validation_f1": 0.20414446417998816,
+    "validation_average_precision": 0.44523240700015393,
+    "validation_roc_auc": 0.6393319716737484,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.2717350409948267
+  },
+  {
+    "name": "LR C=1, ordinary, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.6727051375700024,
+    "validation_precision": 0.5177655329659889,
+    "validation_recall": 0.1339066339066339,
+    "validation_f1": 0.2127825713504861,
+    "validation_average_precision": 0.44443089620822934,
+    "validation_roc_auc": 0.6383861516897513,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.2137640000000829
+  },
+  {
+    "name": "LR C=1, balanced, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6043340637935233,
+    "validation_precision": 0.42935869984906455,
+    "validation_recall": 0.601081081081081,
+    "validation_f1": 0.500911157067098,
+    "validation_average_precision": 0.4449927811073071,
+    "validation_roc_auc": 0.6392368718913382,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.2561113329938962
+  },
+  {
+    "name": "LR C=1, balanced, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.6050807564321078,
+    "validation_precision": 0.42927228127555195,
+    "validation_recall": 0.5933660933660934,
+    "validation_f1": 0.49815383980692673,
+    "validation_average_precision": 0.44419963902148496,
+    "validation_roc_auc": 0.6382806730001009,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.23046074999729171
+  },
+  {
+    "name": "LR C=0.1, ordinary, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6726564402240078,
+    "validation_precision": 0.5184738955823294,
+    "validation_recall": 0.1268796068796069,
+    "validation_f1": 0.20386893012238452,
+    "validation_average_precision": 0.44523510734944227,
+    "validation_roc_auc": 0.6393419062896701,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.2337865410008817
+  },
+  {
+    "name": "LR C=0.1, ordinary, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.672640207775343,
+    "validation_precision": 0.5171637591446258,
+    "validation_recall": 0.13547911547911548,
+    "validation_f1": 0.2147112651376504,
+    "validation_average_precision": 0.44445479304064567,
+    "validation_roc_auc": 0.6383996686277622,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.20689074999972945
+  },
+  {
+    "name": "LR C=0.1, balanced, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6044801558315072,
+    "validation_precision": 0.42943987630894653,
+    "validation_recall": 0.6005405405405405,
+    "validation_f1": 0.5007785608916571,
+    "validation_average_precision": 0.44499753307591283,
+    "validation_roc_auc": 0.639244290841673,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.24591420799697516
+  },
+  {
+    "name": "LR C=0.1, balanced, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.605048291534778,
+    "validation_precision": 0.42922666666666665,
+    "validation_recall": 0.5932186732186732,
+    "validation_f1": 0.49807117070654977,
+    "validation_average_precision": 0.44419915522954084,
+    "validation_roc_auc": 0.6382884153421058,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.23521108299610205
+  },
+  {
+    "name": "LR C=10, ordinary, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 10.0,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6727051375700024,
+    "validation_precision": 0.5187562688064192,
+    "validation_recall": 0.12707616707616706,
+    "validation_f1": 0.20414446417998816,
+    "validation_average_precision": 0.4452333444821512,
+    "validation_roc_auc": 0.6393338083954979,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.24346308399981353
+  },
+  {
+    "name": "LR C=10, ordinary, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 10.0,
+      "class_weight": null
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.6727051375700024,
+    "validation_precision": 0.5177655329659889,
+    "validation_recall": 0.1339066339066339,
+    "validation_f1": 0.2127825713504861,
+    "validation_average_precision": 0.4444303066144477,
+    "validation_roc_auc": 0.6383868806610292,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.23010600000270642
+  },
+  {
+    "name": "LR C=10, balanced, keep=100%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 10.0,
+      "class_weight": "balanced"
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6043340637935233,
+    "validation_precision": 0.42935869984906455,
+    "validation_recall": 0.601081081081081,
+    "validation_f1": 0.500911157067098,
+    "validation_average_precision": 0.4449949334230544,
+    "validation_roc_auc": 0.6392378980494361,
+    "selected_encoded_features": 32,
+    "fit_seconds": 0.29927166600100463
+  },
+  {
+    "name": "LR C=10, balanced, keep=75%",
+    "family": "Logistic regression",
+    "parameters": {
+      "C": 10.0,
+      "class_weight": "balanced"
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.6050645239834429,
+    "validation_precision": 0.42926205033413906,
+    "validation_recall": 0.5934152334152334,
+    "validation_f1": 0.4981642671506951,
+    "validation_average_precision": 0.44419995527930206,
+    "validation_roc_auc": 0.6382810404635638,
+    "selected_encoded_features": 24,
+    "fit_seconds": 0.24773883300076704
+  },
+  {
+    "name": "RF depth=None, leaf=1, ordinary, keep=100%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.662933203473744,
+    "validation_precision": 0.47506309337819974,
+    "validation_recall": 0.19425061425061424,
+    "validation_f1": 0.27574901468382684,
+    "validation_average_precision": 0.41855447943506713,
+    "validation_roc_auc": 0.6152503012813278,
+    "selected_encoded_features": 32,
+    "fit_seconds": 4.98419862499577
+  },
+  {
+    "name": "RF depth=8, leaf=20, ordinary, keep=100%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 8,
+      "min_samples_leaf": 20,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.673451830208587,
+    "validation_precision": 0.566609491137793,
+    "validation_recall": 0.0486977886977887,
+    "validation_f1": 0.08968731616815241,
+    "validation_average_precision": 0.44791038094164776,
+    "validation_roc_auc": 0.6393901011775209,
+    "selected_encoded_features": 32,
+    "fit_seconds": 2.232484749998548
+  },
+  {
+    "name": "RF depth=14, leaf=20, ordinary, keep=100%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 20,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6748315883451018,
+    "validation_precision": 0.5457949308755761,
+    "validation_recall": 0.09312039312039312,
+    "validation_f1": 0.1590966333641172,
+    "validation_average_precision": 0.45070678142428927,
+    "validation_roc_auc": 0.6415755112104645,
+    "selected_encoded_features": 32,
+    "fit_seconds": 3.1674559579987545
+  },
+  {
+    "name": "RF depth=14, leaf=100, ordinary, keep=100%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 100,
+      "class_weight": null
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.6746043340637935,
+    "validation_precision": 0.550531914893617,
+    "validation_recall": 0.08137592137592138,
+    "validation_f1": 0.1417929617261752,
+    "validation_average_precision": 0.4505255345948552,
+    "validation_roc_auc": 0.6419868213427782,
+    "selected_encoded_features": 32,
+    "fit_seconds": 2.849666124995565
+  },
+  {
+    "name": "RF depth=14, leaf=20, balanced, keep=100%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced"
+    },
+    "percentile": 100,
+    "validation_accuracy": 0.5979871763655548,
+    "validation_precision": 0.4262574310333311,
+    "validation_recall": 0.6271744471744471,
+    "validation_f1": 0.507555873697606,
+    "validation_average_precision": 0.4507087672041049,
+    "validation_roc_auc": 0.6419483484542264,
+    "selected_encoded_features": 32,
+    "fit_seconds": 4.191382500001055
+  },
+  {
+    "name": "RF depth=14, leaf=20, balanced, keep=75%",
+    "family": "Random forest",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced"
+    },
+    "percentile": 75,
+    "validation_accuracy": 0.5911695479263047,
+    "validation_precision": 0.4218537909637386,
+    "validation_recall": 0.6414250614250614,
+    "validation_f1": 0.5089682601575294,
+    "validation_average_precision": 0.44912970173655087,
+    "validation_roc_auc": 0.6406965933992961,
+    "selected_encoded_features": 24,
+    "fit_seconds": 3.775266457996622
+  }
+]

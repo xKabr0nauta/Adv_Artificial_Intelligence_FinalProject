@@ -1,0 +1,21 @@
+SAVED-MODEL PREDICTION DEMO
+Target: current BMI-defined obesity status in adults.
+The dataset is not loaded and the model is not retrained.
+
+Hypothetical profile 1
+  Leisure-time activity: Yes
+  Strength activity: 3 times/week
+  Age group: 40–44
+  Education: Graduated college or technical school
+  Income: $50,000–99,999
+
+  Model classification: No BMI-defined obesity
+  Score for the obesity class: 40.3% (uncalibrated)
+  Classification uses the saved model's default 0.50 threshold.
+
+INTERPRETATION
+This is an estimate of CURRENT status, not a diagnosis or future risk.
+The score is not a calibrated personal health probability.
+Use: research into associations and comparison of model performance.
+Substantial errors and group differences limit individual screening use.
+Changing an input does not establish that the change causes a health outcome.
